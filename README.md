@@ -13,7 +13,7 @@ A lightweight bioinformatics application that calculates nucleotide counts and G
 
 ## Workflow
 
-1. Accept a DNA sequence and convert it to uppercase.
+1. Normalize uppercase and lowercase input, remove whitespace, and validate A/T/G/C characters.
 2. Count each nucleotide (A, T, G and C).
 3. Calculate GC content: (G + C) / sequence length × 100.
 4. Display the results in a simple interactive interface.
@@ -40,8 +40,12 @@ Input: `ATGCGC`
 | C | 2 |
 | GC content | 66.67% |
 
+## Tests
+
+Run `python -m unittest -v` to verify nucleotide counts, GC percentages, whitespace handling, and invalid input rejection.
+
 ## Limitations and next steps
 
-Use unspaced DNA sequences containing only A, T, G and C. The current implementation does not remove whitespace or validate unsupported characters. Input validation, FASTA import and automated tests are possible next steps.
+The analyzer accepts A, T, G and C only. Whitespace and lowercase input are handled, but ambiguous nucleotide symbols such as N and FASTA headers are not supported. FASTA import is a possible next step.
 
 This is an educational bioinformatics tool, not a clinical application.
