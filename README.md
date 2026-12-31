@@ -2,6 +2,12 @@
 
 A lightweight bioinformatics application that calculates nucleotide counts and GC content from a DNA sequence using Python and Streamlit.
 
+## Example visualization
+
+![GC content and nucleotide count for example sequence ATGCGC](docs/sequence-example.png)
+
+Computed from the analyzer's example input; this is a static output visualization, not a screenshot of the application.
+
 ## Project overview
 
 | Aspect | Details |
