@@ -1,14 +1,24 @@
-# GC Content Calculator
+# DNA GC Content Analyzer
 
-A simple bioinformatics learning project built with Python and Streamlit. It calculates the percentage of guanine (G) and cytosine (C) in a DNA sequence.
+A lightweight bioinformatics application that calculates nucleotide counts and GC content from a DNA sequence using Python and Streamlit.
 
-## Features
+## Project overview
 
-- Accepts a DNA sequence as text.
-- Displays sequence length and nucleotide counts (A, T, G, C).
-- Calculates GC content as (G + C) / sequence length × 100.
+| Aspect | Details |
+| --- | --- |
+| Domain | Bioinformatics |
+| Input | DNA sequence entered as text |
+| Output | Sequence length, A/T/G/C counts and GC content |
+| Tools | Python, Streamlit |
 
-## Getting started
+## Workflow
+
+1. Accept a DNA sequence and convert it to uppercase.
+2. Count each nucleotide (A, T, G and C).
+3. Calculate GC content: (G + C) / sequence length × 100.
+4. Display the results in a simple interactive interface.
+
+## Run locally
 
 ```bash
 git clone https://github.com/nawaf-Alharthi/gc-content-calculator.git
@@ -17,6 +27,21 @@ python -m pip install -r requirements.txt
 python -m streamlit run Content_Calculator.py
 ```
 
-Try a sequence such as `ATGC`; its expected GC content is 50%.
+## Example
 
-**Limitation:** Enter unspaced sequences containing only A, T, G, and C. The current implementation does not validate unsupported characters or remove whitespace. This is an educational calculator, not a clinical tool.
+Input: `ATGCGC`
+
+| Metric | Expected output |
+| --- | ---: |
+| Sequence length | 6 |
+| A | 1 |
+| T | 1 |
+| G | 2 |
+| C | 2 |
+| GC content | 66.67% |
+
+## Limitations and next steps
+
+Use unspaced DNA sequences containing only A, T, G and C. The current implementation does not remove whitespace or validate unsupported characters. Input validation, FASTA import and automated tests are possible next steps.
+
+This is an educational bioinformatics tool, not a clinical application.
